@@ -1,5 +1,9 @@
 # Customer Segmentation & RFM Analysis
 
+## 📄 Project Report
+
+[View Customer Segmentation & RFM Analysis Report (PDF)](https://github.com/maheshgawande2005/Customer-Segmentation-RFM-Analysis/blob/main/Customer_Segmentation_and_RFM_Analysis_Project_Report.pdf)
+
 ## 1. Project Overview
 
 This project focuses on analyzing online retail transaction data to understand customer purchasing behaviour, identify valuable customer groups, and develop data-driven customer retention strategies.
