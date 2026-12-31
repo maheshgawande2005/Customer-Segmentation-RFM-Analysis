@@ -353,8 +353,11 @@ Customer-Segmentation-RFM-Analysis/
 ├── Screenshots/
 │   └── dashboard.png
 │
+├── Customer_Segmentation_and_RFM_Analysis_Project_Report.pdf
 ├── README.md
 └── requirements.txt
+
+
 ```
 
 ## 13. How to Run the Project
